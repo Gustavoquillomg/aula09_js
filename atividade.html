@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Atividade</title>
+  <script>
+    function enviar1() {
+      var v1 = document.getElementById("num1").value;
+      var v2 = document.getElementById("num2").value;
+      alert(v1 == v2);
+    }
+
+    function enviar2() {
+      var v3 = document.getElementById("num3").value;
+      var v4 = document.getElementById("num4").value;
+      alert(v3 != v4);
+    }
+
+    function enviar3() {
+      var v5 = Number(document.getElementById("num5").value);
+      var v6 = Number(document.getElementById("num6").value);
+      alert(v5 > v6);
+    }
+
+    function enviar4() {
+      var v7 = Number(document.getElementById("num7").value);
+      var v8 = Number(document.getElementById("num8").value);
+      alert(v7 >= v8);
+    }
+
+    function enviar5() {
+      var v9 = Number(document.getElementById("num9").value);
+      var v10 = Number(document.getElementById("num10").value);
+      alert(v9 < v10);
+    }
+
+    function enviar6() {
+      var v11 = Number(document.getElementById("num11").value);
+      var v12 = Number(document.getElementById("num12").value);
+      alert(v11 <= v12);
+    }
+  </script>
+</head>
+<body>
+  <div>
+    <input type="text" id="num1"> 
+    <label>==</label>
+    <input type="text" id="num2">
+    <button onclick="enviar1()">Comparar</button>
+  </div>
+
+  <div>
+    <input type="text" id="num3"> 
+    <label>!=</label>
+    <input type="text" id="num4">
+    <button onclick="enviar2()">Comparar</button>
+  </div>
+
+  <div>
+    <input type="text" id="num5"> 
+    <label>></label>
+    <input type="text" id="num6">
+    <button onclick="enviar3()">Comparar</button>
+  </div>
+
+  <div>
+    <input type="text" id="num7"> 
+    <label>>=</label>
+    <input type="text" id="num8">
+    <button onclick="enviar4()">Comparar</button>
+  </div>
+
+  <div>
+    <input type="text" id="num9"> 
+    <label><</label>
+    <input type="text" id="num10">
+    <button onclick="enviar5()">Comparar</button>
+  </div>
+
+  <div>
+    <input type="text" id="num11"> 
+    <label><=</label>
+    <input type="text" id="num12"> 
+    <button onclick="enviar6()">Comparar</button>
+  </div>
+</body>
+</html>
